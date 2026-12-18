@@ -1,0 +1,63 @@
+!SESSION 2026-12-17 12:15:29.428 -----------------------------------------------
+eclipse.buildId=Version 2.3.0
+java.version=21.0.12.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=macosx, ARCH=aarch64, WS=cocoa, NL=en_IN
+Framework arguments:  -keyring /Users/shlokpatil/.eclipse_keyring
+Command-line arguments:  -os macosx -ws cocoa -arch aarch64 -keyring /Users/shlokpatil/.eclipse_keyring
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-12-17 12:17:10.925
+!MESSAGE Log4j2 initialized with config file /Users/shlokpatil/Desktop/ARM-data/IIT_10_ARM_994_Shlok/day3 ass/stmday3Q2/.metadata/.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-12-17 12:17:13.869
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-12-17 12:18:26.256
+!MESSAGE Indexed 'altled' (3 sources, 53 headers) in 0.532 sec: 1,954 declarations; 2,867 references; 0 unresolved inclusions; 2 syntax errors; 0 unresolved names (0%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-12-17 12:20:21.766
+!MESSAGE Indexed 'altled' (5 sources, 64 headers) in 0.281 sec: 3,413 declarations; 5,709 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.022%)
+!SESSION 2026-12-17 12:21:04.197 -----------------------------------------------
+eclipse.buildId=Version 2.3.0
+java.version=21.0.12.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=macosx, ARCH=aarch64, WS=cocoa, NL=en_IN
+Framework arguments:  -keyring /Users/shlokpatil/.eclipse_keyring
+Command-line arguments:  -os macosx -ws cocoa -arch aarch64 -keyring /Users/shlokpatil/.eclipse_keyring
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-12-17 12:21:11.268
+!MESSAGE Log4j2 initialized with config file /Users/shlokpatil/Desktop/ARM-data/IIT_10_ARM_994_Shlok/day3 ass/stmday3Q2/.metadata/.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-12-17 12:21:14.270
+!MESSAGE Started RMI Server, listening on port 41337
+!SESSION 2026-12-18 09:19:14.595 -----------------------------------------------
+eclipse.buildId=Version 2.3.0
+java.version=21.0.12.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=macosx, ARCH=aarch64, WS=cocoa, NL=en_IN
+Framework arguments:  -keyring /Users/shlokpatil/.eclipse_keyring
+Command-line arguments:  -os macosx -ws cocoa -arch aarch64 -keyring /Users/shlokpatil/.eclipse_keyring
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-12-18 09:19:22.535
+!MESSAGE Log4j2 initialized with config file /Users/shlokpatil/Desktop/ARM-data/IIT_10_ARM_994_Shlok/day3 ass/stmday3Q2/.metadata/.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-12-18 09:19:25.221
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY com.st.stm32cube.ide.mcu.debug.swv 1 1 2026-12-18 09:19:50.518
+!MESSAGE SWV configuration; base: 36000000; minDiv: 18; maxDiv: 65535; maxSWO: 2000000; limit: 2000000 => SWO: 2000000; CPU: 16000000; div: 8
+
+!ENTRY com.st.stm32cube.ide.mcu.debug.swv 1 1 2026-12-18 09:19:57.891
+!MESSAGE SWV configuration; base: 36000000; minDiv: 18; maxDiv: 65535; maxSWO: 2000000; limit: 2000000 => SWO: 2000000; CPU: 16000000; div: 8
+
+!ENTRY com.st.stm32cube.ide.mcu.debug.swv 1 1 2026-12-18 09:20:54.541
+!MESSAGE SWV configuration; base: 36000000; minDiv: 18; maxDiv: 65535; maxSWO: 2000000; limit: 2000000 => SWO: 2000000; CPU: 16000000; div: 8
+
+!ENTRY com.st.stm32cube.ide.mcu.debug.swv 1 1 2026-12-18 09:21:02.137
+!MESSAGE SWV configuration; base: 36000000; minDiv: 18; maxDiv: 65535; maxSWO: 2000000; limit: 2000000 => SWO: 2000000; CPU: 16000000; div: 8
+
+!ENTRY com.st.stm32cube.ide.mcu.debug.swv 1 1 2026-12-18 09:21:42.114
+!MESSAGE SWV configuration; base: 36000000; minDiv: 18; maxDiv: 65535; maxSWO: 2000000; limit: 2000000 => SWO: 2000000; CPU: 16000000; div: 8
+
+!ENTRY com.st.stm32cube.ide.mcu.debug.swv 1 1 2026-12-18 09:21:50.009
+!MESSAGE SWV configuration; base: 36000000; minDiv: 18; maxDiv: 65535; maxSWO: 2000000; limit: 2000000 => SWO: 2000000; CPU: 16000000; div: 8

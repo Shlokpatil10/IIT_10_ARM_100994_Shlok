@@ -1,0 +1,32 @@
+2026-12-18 09:23:31,034 [INFO] Activator:177 - 
+
+
+2026-12-18 09:23:31,035 [INFO] Activator:178 - !SESSION log4j initialized
+2026-12-18 09:23:33,397 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-12-18 09:23:33,566 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] Start the detection of the machine's architecture
+2026-12-18 09:23:33,573 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] use arm architecture
+2026-12-18 09:23:33,573 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] Architecture: Apple Silicon (ARM64)
+2026-12-18 09:23:50,703 [INFO] Activator:177 - 
+
+
+2026-12-18 09:23:50,704 [INFO] Activator:178 - !SESSION log4j initialized
+2026-12-18 09:23:53,066 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-12-18 09:23:53,209 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] Start the detection of the machine's architecture
+2026-12-18 09:23:53,218 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] use arm architecture
+2026-12-18 09:23:53,218 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] Architecture: Apple Silicon (ARM64)
+2026-12-18 09:26:35,559 [INFO] Activator:177 - 
+
+
+2026-12-18 09:26:35,560 [INFO] Activator:178 - !SESSION log4j initialized
+2026-12-18 09:26:38,297 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-12-18 09:26:38,426 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] Start the detection of the machine's architecture
+2026-12-18 09:26:38,438 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] use arm architecture
+2026-12-18 09:26:38,438 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] Architecture: Apple Silicon (ARM64)
+2026-12-18 09:37:02,578 [INFO] Activator:177 - 
+
+
+2026-12-18 09:37:02,579 [INFO] Activator:178 - !SESSION log4j initialized
+2026-12-18 09:37:05,248 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-12-18 09:37:05,373 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] Start the detection of the machine's architecture
+2026-12-18 09:37:05,385 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] use arm architecture
+2026-12-18 09:37:05,385 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] Architecture: Apple Silicon (ARM64)

@@ -1,0 +1,10 @@
+09:17:42 **** Incremental Build of configuration Debug for project runled ****
+make -j5 all 
+arm-none-eabi-size  runled.elf 
+   text	   data	    bss	    dec	    hex	filename
+   1096	      4	   1564	   2664	    a68	runled.elf
+Finished building: default.size.stdout
+ 
+
+09:17:42 Build Finished. 0 errors, 0 warnings. (took 76ms)
+

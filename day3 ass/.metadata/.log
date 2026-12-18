@@ -1,0 +1,19 @@
+!SESSION 2026-12-17 11:34:56.301 -----------------------------------------------
+eclipse.buildId=Version 2.3.0
+java.version=21.0.12.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=macosx, ARCH=aarch64, WS=cocoa, NL=en_IN
+Framework arguments:  -keyring /Users/shlokpatil/.eclipse_keyring
+Command-line arguments:  -os macosx -ws cocoa -arch aarch64 -keyring /Users/shlokpatil/.eclipse_keyring
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-12-17 11:35:31.665
+!MESSAGE Log4j2 initialized with config file /Users/shlokpatil/Desktop/ARM-data/IIT_10_ARM_994_Shlok/day3 ass/.metadata/.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-12-17 11:35:35.384
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-12-17 11:37:58.518
+!MESSAGE Indexed 'stmday3Q1' (3 sources, 53 headers) in 0.403 sec: 1,954 declarations; 2,867 references; 0 unresolved inclusions; 2 syntax errors; 0 unresolved names (0%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-12-17 11:38:41.771
+!MESSAGE Indexed 'stmday3Q1' (3 sources, 53 headers) in 0.099 sec: 1,954 declarations; 2,866 references; 0 unresolved inclusions; 1 syntax errors; 0 unresolved names (0%)
